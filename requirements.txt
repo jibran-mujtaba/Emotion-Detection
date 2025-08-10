@@ -1,0 +1,13 @@
+librosa
+resampy
+numpy
+pandas
+scikit-learn
+matplotlib
+soundfile
+kaggle
+joblib
+seaborn
+tensorflow
+tensorflow-addons
+tensorflow-datasets
